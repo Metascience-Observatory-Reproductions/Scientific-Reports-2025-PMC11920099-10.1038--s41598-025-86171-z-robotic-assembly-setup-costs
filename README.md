@@ -11,6 +11,10 @@
 
 R. Naresh, G. Kanagaraj, Jayant Giri, Vincent F. Yu, Amanullah Fatehmulla, Saurav Mallik. "Cost-efficient design and optimization of robotic assembly lines using a non-dominated sorting genetic algorithm framework". *Scientific Reports* 15, article 9367 (2025). DOI: [10.1038/s41598-025-86171-z](https://doi.org/10.1038/s41598-025-86171-z). Europe PMC: [PMC11920099](https://europepmc.org/article/PMC/PMC11920099).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 2, "The data for the case study Problem-1." It has 10 tasks and, for each of three robots, a "Task Time" and a "Setup cost" column. The paper describes it in the section "Computational experiments and numerical insights", subsection "Case study problem-1": "Table 2 displays the task time and setup cost required for each robot to complete every task." The same section opens: "This section evaluates the effectiveness of the proposed total cost approach for the robotic assembly line balancing problem by applying it to two case studies: one based on the work of Yoosefelahi et al." The abstract says: "The effectiveness of the proposed approach is validated through three case study problems taken from the literature". The Data availability statement says: "The datasets used and/or analysed during the current study available from the corresponding author on reasonable request."
@@ -155,7 +159,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "The authors extend their appreciation to Researchers Supporting Project number (RSPD2025R1041), King Saud University, Riyadh, Saudi Arabia, for financial assistance."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
